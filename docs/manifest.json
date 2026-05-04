@@ -1,0 +1,21 @@
+{
+  "name": "Manos Libres",
+  "short_name": "Manos Libres",
+  "description": "PWA de gestión para el emprendimiento gastronómico Manos Libres",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2f2f38",
+  "theme_color": "#2f2f38",
+  "icons": [
+    {
+      "src": "/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
